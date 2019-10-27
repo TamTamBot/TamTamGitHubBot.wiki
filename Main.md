@@ -1,7 +1,6 @@
 # How to subscribe to repository updates
 
-To subscribe to repository updates, you must have ***administrator*** rights for this repository (if the repository is inside the organization,
- have the status of the ***owner*** of the organization).  
+To subscribe to repository updates, you must have ***administrator*** rights for this repository (if the repository is inside the organization - have the ***owner*** status of the organization).  
 The bot creates a github webhook in the repository and catches events. 
 To create a web hook, the bot must have a token with certain access rights. 
 
